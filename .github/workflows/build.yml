@@ -1,5 +1,4 @@
 name: Build WIN60HE APK
-
 on:
   workflow_dispatch:
   push:
